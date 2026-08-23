@@ -13,7 +13,7 @@ LINE_COLOR = (80,50,30)
 BLACK = (30,30,30)
 WHITE = (245,245,245)
 WIN_LINE_COLOR = (0,255,255)
-TEXT_AREA = pg.Rect(440,0,70,40)
+TEXT_AREA = pg.Rect(460,0,80,45)
 
 player = 1
 stone_count = 0
@@ -61,8 +61,8 @@ def batch_place_stone(stone_list):
 
 #当前玩家提示
 def now_player():
-    write_font = pg.font.Font('msyh.ttc', 30)
-    screen.blit(write_font.render(str('当前玩家为：'+current_player(player)[0]),True,BLACK),(270,0))
+    write_font = pg.font.Font('msyh.ttc', 35)
+    screen.blit(write_font.render(str('当前玩家为：'+current_player(player)[0]),True,BLACK),(260,0))
 
 #胜利提示线函数
 def win_line(start_position,end_position):
