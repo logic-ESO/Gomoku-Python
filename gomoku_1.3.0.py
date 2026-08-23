@@ -150,7 +150,7 @@ while running_1:
                     screen.fill(BG_COLOR, TEXT_AREA)
                     now_player()
                     pg.display.flip()
-            elif event.button == 3 and not history:
+            elif event.button == 3 and history:
                 last_stone = history.pop()
                 board_list[last_stone[0][0]][last_stone[0][1]] = 0
                 player = -player
