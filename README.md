@@ -20,10 +20,11 @@
 - 设置按钮暂时无法使用
 
 ###更新内容
-- v2.1.1：修复了一些已知的问题
-- v2.1.0：新增重新开始与返回主界面按钮，同时修复了一些已知的问题
-- v2.0.0：增加界面切换，修改游戏流程
-- v1.3.0：增加悔棋功能
-- v1.2.1：修复了一些已知的问题
-- v1.2.0：实时显示当前玩家
-- v1.1.0：增加了天元和星位
+- [v2.1.1](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v2.1.1)：修复了一些已知的问题
+- [v2.1.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/2.1.0)：新增重新开始与返回主界面按钮，同时修复了一些已知的问题
+- [v2.0.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/2.0.0)：增加界面切换，修改游戏流程
+- [v1.3.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/1.3.0)：增加悔棋功能
+- [v1.2.1](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v1.2.1)：修复了一些已知的问题
+- [v1.2.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v1.2.0)：实时显示当前玩家
+- [v1.1.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v1.1.0)：增加了天元和星位
+- [v1.0.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v1.0.0)
