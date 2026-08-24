@@ -1,4 +1,5 @@
-gomoku_1*.py
-gomoku_2.0.0/
-gomoku_2.1.0/
 __pycache__
+/gomoku_1*.py
+/gomoku_2.0.0/
+/gomoku_2.1.0/
+/gomoku_2.1.1/
