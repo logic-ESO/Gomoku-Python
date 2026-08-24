@@ -87,14 +87,14 @@ def draw_home():
     home.blit(fonts[35].render('关闭', True, (0, 0, 0)),(363,600))
 
 #绘制棋盘
-def draw_board():
+def draw_game():
     draw_bg(game)
     # 绘制网格线
     for a in range(15):
         pg.draw.line(game, LINE_COLOR, (a * 50 + 65, 65), (a * 50 + 65, 765), 2)  # 竖线
         pg.draw.line(game, LINE_COLOR, (65, a * 50 + 65), (765, a * 50 + 65), 2)  # 横线
     # 标序号
-    game.blit(fonts[22].render('0', True, (0, 0, 0)), (25, 39))
+    game.blit(fonts[22].render('0', True, (0, 0, 0)), (27, 39))
     for a in range(14):
         game.blit(fonts[22].render(str(a + 1), True, (0, 0, 0)), (a * 49.4 + 110, 39))
     for a in range(14):
@@ -105,6 +105,12 @@ def draw_board():
         pg.draw.circle(game, BLACK, index_position(pos), 7)
     #玩家提示
     now_player()
+    #绘制按钮
+    pg.draw.rect(game, BTN_COLOR, RESTART_AREA)
+    pg.draw.rect(game, BTN_COLOR, BACK_AREA)
+
+    game.blit(fonts[35].render('重新开始', True, (0, 0, 0)), (50, -4))
+    game.blit(fonts[35].render('返回主界面', True, (0, 0, 0)), (605, -4))
 
 #绘制设置界面
 def draw_setting():

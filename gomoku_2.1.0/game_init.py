@@ -1,4 +1,5 @@
 import sys
+import copy
 import pygame as pg
 from config import SIZE
 

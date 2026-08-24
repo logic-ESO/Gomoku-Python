@@ -23,7 +23,8 @@ state = {
     'player': 1,
     'stone_count': 0,
     'board_list': [[0]*15 for _ in range(15)],
-    'history': []
+    'history': [],
+    'game_running': False,
 }
 
-print(state)
+#print(state)
