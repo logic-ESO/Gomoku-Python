@@ -14,7 +14,7 @@ START_AREA = pg.Rect(325,400,150,50)#开始按钮
 SETTING_AREA = pg.Rect(325,500,150,50)#设置按钮
 CLOSE_AREA = pg.Rect(325,600,150,50)#关闭按钮
 
-PLAYER_AREA = pg.Rect(460,0,80,45)#玩家提示区域
+PLAYER_AREA = pg.Rect(270,0,270,45)#玩家提示区域
 RESTART_AREA = pg.Rect(40,0,155,45)#重新开始按钮
 BACK_AREA = pg.Rect(600,0,185,45)#返回主界面按钮
 
