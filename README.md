@@ -15,11 +15,11 @@
 - Python 3.12.10
 - Pygame-ce 2.5.7
 
-###补充说明
+### 补充说明
 - 目前仅支持无禁手规则（自由规则）
 - 设置按钮暂时无法使用
 
-###历史版本
+### 历史版本
 - [v2.1.1](https://github.com/logic-ESO/Gomoku-Python/releases/tag/v2.1.1)：修复了一些已知的问题
 - [v2.1.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/2.1.0)：新增重新开始与返回主界面按钮，同时修复了一些已知的问题
 - [v2.0.0](https://github.com/logic-ESO/Gomoku-Python/releases/tag/2.0.0)：增加界面切换，修改游戏流程
